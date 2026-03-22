@@ -1,0 +1,88 @@
+body{
+font-family: Arial;
+background:#f2f2f2;
+display:flex;
+justify-content:center;
+align-items:center;
+min-height:100vh;
+margin:0;
+padding:10px;
+}
+
+.container{
+background:white;
+padding:25px;
+width:100%;
+max-width:400px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+h2{
+text-align:center;
+font-size:22px;
+}
+
+input, textarea{
+width:100%;
+padding:10px;
+margin:8px 0;
+border:1px solid #ccc;
+border-radius:5px;
+font-size:14px;
+}
+
+.gender{
+display:flex;
+gap:10px;
+margin:10px 0;
+flex-wrap:wrap;
+}
+
+button{
+width:100%;
+padding:12px;
+background:#007bff;
+border:none;
+color:white;
+font-size:16px;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#0056b3;
+}
+
+.error{
+color:red;
+font-size:14px;
+text-align:center;
+}
+
+/* 🔥 MOBILE FIX */
+@media (max-width: 600px){
+
+.container{
+padding:15px;
+}
+
+h2{
+font-size:18px;
+}
+
+input, textarea{
+font-size:13px;
+padding:9px;
+}
+
+button{
+font-size:14px;
+padding:10px;
+}
+
+.gender{
+flex-direction:column;
+}
+
+}
